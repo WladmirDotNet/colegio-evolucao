@@ -1,0 +1,62 @@
+[
+  {
+    "ano": "2025",
+    "albums": [
+      {
+        "id": "festa-junina-2025",
+        "titulo": "Festa Junina 2025",
+        "fotos": [
+          { "src": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80", "alt": "Alunos na quadrilha" },
+          { "src": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80", "alt": "Apresentação de dança" },
+          { "src": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80", "alt": "Barraquinha de comidas" },
+          { "src": "https://images.unsplash.com/photo-1546519638405-a2a29edfb29d?w=600&q=80", "alt": "Crianças brincando" }
+        ]
+      },
+      {
+        "id": "olimpiadas-2025",
+        "titulo": "Olimpíadas Internas 2025",
+        "fotos": [
+          { "src": "https://images.unsplash.com/photo-1546519638405-a2a29edfb29d?w=600&q=80", "alt": "Partida de futebol" },
+          { "src": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80", "alt": "Entrega de troféus" },
+          { "src": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80", "alt": "Corrida de atletismo" },
+          { "src": "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=600&q=80", "alt": "Time comemorando" }
+        ]
+      },
+      {
+        "id": "dia-a-dia-2025",
+        "titulo": "Dia a Dia na Escola",
+        "fotos": [
+          { "src": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&q=80", "alt": "Aula de artes" },
+          { "src": "https://images.unsplash.com/photo-1503676382389-4809596d5290?w=600&q=80", "alt": "Leitura em sala" },
+          { "src": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80", "alt": "Atividade em grupo" },
+          { "src": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80", "alt": "Recreio" }
+        ]
+      }
+    ]
+  },
+  {
+    "ano": "2024",
+    "albums": [
+      {
+        "id": "formatura-2024",
+        "titulo": "Formatura 9º Ano 2024",
+        "fotos": [
+          { "src": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80", "alt": "Cerimônia de formatura" },
+          { "src": "https://images.unsplash.com/photo-1627556704302-624286467c65?w=600&q=80", "alt": "Formandos com diplomas" },
+          { "src": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80", "alt": "Confraternização" },
+          { "src": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80", "alt": "Família e formandos" }
+        ]
+      },
+      {
+        "id": "projetos-2024",
+        "titulo": "Projetos Pedagógicos 2024",
+        "fotos": [
+          { "src": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80", "alt": "Projeto horta escolar" },
+          { "src": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&q=80", "alt": "Feira de ciências" },
+          { "src": "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=600&q=80", "alt": "Projeto de leitura" },
+          { "src": "https://images.unsplash.com/photo-1503676382389-4809596d5290?w=600&q=80", "alt": "Apresentação de trabalhos" }
+        ]
+      }
+    ]
+  }
+]

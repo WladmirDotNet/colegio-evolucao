@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "festa-junina-2025",
+    "titulo": "Festa Junina 2025: Uma noite inesquecível!",
+    "data": "2025-06-15",
+    "resumo": "Nossa tradicional Festa Junina reuniu famílias, alunos e professores em uma tarde repleta de alegria, forró e muita comida típica. O evento foi um sucesso absoluto.",
+    "imagem": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80",
+    "categoria": "Evento",
+    "conteudo": "A Festa Junina do Colégio Evolução 2025 superou todas as expectativas. Com quadrilha, barraquinhas e apresentações musicais, o evento reuniu mais de 300 pessoas entre alunos, pais e professores. As crianças mostraram toda a sua desenvoltura no palco, emocionando os presentes. O colégio agradece a participação de todas as famílias que tornaram esse momento tão especial."
+  },
+  {
+    "slug": "matriculas-abertas-2026",
+    "titulo": "Matrículas 2026 já estão abertas!",
+    "data": "2025-10-01",
+    "resumo": "As inscrições para o ano letivo de 2026 estão abertas. Não perca a oportunidade de garantir a vaga do seu filho no Colégio Evolução. Vagas limitadas!",
+    "imagem": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80",
+    "categoria": "Matrícula",
+    "conteudo": "O Colégio Evolução anuncia a abertura das matrículas para o ano letivo de 2026. Oferecemos do Ensino Infantil ao 9º ano do Fundamental, com metodologia pedagógica diferenciada e ambiente familiar acolhedor. Entre em contato pelo WhatsApp ou visite nossa escola para conhecer nossa proposta e garantir a vaga do seu filho. As vagas são limitadas e a procura é alta!"
+  },
+  {
+    "slug": "projeto-meio-ambiente-2025",
+    "titulo": "Projeto Meio Ambiente: Alunos criam horta escolar",
+    "data": "2025-05-22",
+    "resumo": "Em comemoração ao Dia do Meio Ambiente, os alunos do 4º e 5º ano criaram uma horta orgânica no pátio da escola com o auxílio dos professores.",
+    "imagem": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80",
+    "categoria": "Projeto",
+    "conteudo": "Em comemoração ao Dia do Meio Ambiente, os alunos do 4º e 5º ano se reuniram para criar uma horta orgânica no pátio da escola. Com o auxílio das professoras de Ciências e Arte, as crianças aprenderam sobre plantio, compostagem e a importância de cuidar do planeta. A horta já produz temperos e vegetais que são usados na merenda escolar. Um projeto que une aprendizado, consciência ambiental e responsabilidade."
+  },
+  {
+    "slug": "olimpiadas-internas-2025",
+    "titulo": "Olimpíadas Internas: Esporte e integração",
+    "data": "2025-09-10",
+    "resumo": "As Olimpíadas Internas do Colégio Evolução agitaram os alunos com competições de futebol, vôlei, natação e muito mais. Um dia de muita energia e companheirismo.",
+    "imagem": "https://images.unsplash.com/photo-1546519638405-a2a29edfb29d?w=800&q=80",
+    "categoria": "Esporte",
+    "conteudo": "As Olimpíadas Internas do Colégio Evolução foram um espetáculo de esporte e confraternização. Os alunos competiram em modalidades como futebol, vôlei, atletismo e queimada, sempre com foco na saudável competição e no espírito de equipe. O evento reforça nosso compromisso com a educação integral, que vai além da sala de aula e incentiva o desenvolvimento físico e social dos estudantes."
+  },
+  {
+    "slug": "formatura-fundamental-2024",
+    "titulo": "Emoção na Formatura do 9º ano 2024",
+    "data": "2024-12-10",
+    "resumo": "Uma cerimônia emocionante marcou a formatura dos alunos do 9º ano, que concluíram o Ensino Fundamental com louvor. Parabéns a todos os formandos!",
+    "imagem": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+    "categoria": "Formatura",
+    "conteudo": "A cerimônia de formatura do 9º ano 2024 foi um momento de grande emoção para toda a comunidade escolar. Alunos, pais e professores se reuniram para celebrar a conclusão do Ensino Fundamental, repleta de memórias e conquistas. A diretora destacou o crescimento e a dedicação de cada formando. Que todos sigam em frente com os valores aprendidos no Colégio Evolução!"
+  }
+]

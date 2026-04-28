@@ -1,0 +1,79 @@
+[
+  {
+    "mes": "Janeiro",
+    "eventos": [
+      { "titulo": "Início do Ano Letivo 2026", "data": "2026-01-26", "tipo": "letivo", "descricao": "Retorno das aulas para todos os anos" },
+      { "titulo": "Reunião de Pais e Mestres", "data": "2026-01-28", "tipo": "reuniao", "descricao": "Apresentação do plano pedagógico do ano" }
+    ]
+  },
+  {
+    "mes": "Fevereiro",
+    "eventos": [
+      { "titulo": "Carnaval — Recesso", "data": "2026-02-16", "tipo": "feriado", "descricao": "Recesso de Carnaval (16 a 18/02)" },
+      { "titulo": "Semana de Projetos Interdisciplinares", "data": "2026-02-23", "tipo": "evento", "descricao": "Apresentação dos projetos bimestrais" }
+    ]
+  },
+  {
+    "mes": "Março",
+    "eventos": [
+      { "titulo": "Avaliações do 1º Bimestre", "data": "2026-03-23", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas" },
+      { "titulo": "Entrega de Boletins", "data": "2026-03-31", "tipo": "reuniao", "descricao": "Entrega de boletins com reunião de pais" }
+    ]
+  },
+  {
+    "mes": "Abril",
+    "eventos": [
+      { "titulo": "Semana Santa — Recesso", "data": "2026-04-02", "tipo": "feriado", "descricao": "Recesso de Semana Santa (02 a 05/04)" },
+      { "titulo": "Festa do Folclore", "data": "2026-04-22", "tipo": "evento", "descricao": "Apresentações culturais e folclóricas" }
+    ]
+  },
+  {
+    "mes": "Maio",
+    "eventos": [
+      { "titulo": "Dia das Mães", "data": "2026-05-09", "tipo": "evento", "descricao": "Celebração especial para as mães" },
+      { "titulo": "Avaliações do 2º Bimestre", "data": "2026-05-25", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas" }
+    ]
+  },
+  {
+    "mes": "Junho",
+    "eventos": [
+      { "titulo": "Festa Junina", "data": "2026-06-13", "tipo": "evento", "descricao": "Nossa tradicional Festa Junina com quadrilha e forró" },
+      { "titulo": "Recesso Julho", "data": "2026-06-29", "tipo": "feriado", "descricao": "Início do recesso de julho (29/06 a 17/07)" }
+    ]
+  },
+  {
+    "mes": "Agosto",
+    "eventos": [
+      { "titulo": "Retorno do Recesso", "data": "2026-08-03", "tipo": "letivo", "descricao": "Retorno às aulas após recesso de julho" },
+      { "titulo": "Avaliações do 3º Bimestre", "data": "2026-08-24", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas" }
+    ]
+  },
+  {
+    "mes": "Setembro",
+    "eventos": [
+      { "titulo": "Semana da Pátria", "data": "2026-09-07", "tipo": "evento", "descricao": "Desfile e atividades cívicas" },
+      { "titulo": "Olimpíadas Internas", "data": "2026-09-14", "tipo": "evento", "descricao": "Competições esportivas entre as turmas" }
+    ]
+  },
+  {
+    "mes": "Outubro",
+    "eventos": [
+      { "titulo": "Semana da Criança", "data": "2026-10-12", "tipo": "evento", "descricao": "Atividades especiais de comemoração" },
+      { "titulo": "Abertura de Matrículas 2027", "data": "2026-10-19", "tipo": "matricula", "descricao": "Início das inscrições para o ano letivo 2027" }
+    ]
+  },
+  {
+    "mes": "Novembro",
+    "eventos": [
+      { "titulo": "Avaliações do 4º Bimestre", "data": "2026-11-09", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas finais" },
+      { "titulo": "Encerramento de Matrículas 2027", "data": "2026-11-30", "tipo": "matricula", "descricao": "Último dia para renovação de matrículas" }
+    ]
+  },
+  {
+    "mes": "Dezembro",
+    "eventos": [
+      { "titulo": "Formatura do 9º Ano", "data": "2026-12-04", "tipo": "evento", "descricao": "Cerimônia de formatura dos alunos do 9º ano" },
+      { "titulo": "Último Dia Letivo", "data": "2026-12-18", "tipo": "letivo", "descricao": "Encerramento do ano letivo 2026" }
+    ]
+  }
+]

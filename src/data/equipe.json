@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nome": "Dra. Ana Paula Ferreira",
+    "cargo": "Diretora",
+    "disciplina": "Gestão Escolar",
+    "foto": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop&q=80",
+    "bio": "Pedagoga com 15 anos de experiência em gestão escolar e educação infantil."
+  },
+  {
+    "id": 2,
+    "nome": "Prof. Carlos Eduardo Lima",
+    "cargo": "Coordenador Pedagógico",
+    "disciplina": "Coordenação",
+    "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80",
+    "bio": "Especialista em currículo e avaliação, com foco em metodologias ativas de aprendizagem."
+  },
+  {
+    "id": 3,
+    "nome": "Profa. Mariana Souza",
+    "cargo": "Professora",
+    "disciplina": "Português e Literatura",
+    "foto": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&q=80",
+    "bio": "Letras pela UFRN, apaixonada por promover o amor à leitura desde os primeiros anos."
+  },
+  {
+    "id": 4,
+    "nome": "Prof. Roberto Almeida",
+    "cargo": "Professor",
+    "disciplina": "Matemática",
+    "foto": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&h=400&fit=crop&q=80",
+    "bio": "Mestre em Educação Matemática, especializado em tornar a matemática acessível e divertida."
+  },
+  {
+    "id": 5,
+    "nome": "Profa. Juliana Costa",
+    "cargo": "Professora",
+    "disciplina": "Ciências e Biologia",
+    "foto": "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=400&h=400&fit=crop&q=80",
+    "bio": "Bióloga com especialização em Educação Ambiental, coordena o projeto de horta escolar."
+  },
+  {
+    "id": 6,
+    "nome": "Profa. Fernanda Rodrigues",
+    "cargo": "Professora",
+    "disciplina": "Educação Infantil",
+    "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&q=80",
+    "bio": "Especialista em Educação Infantil com abordagem lúdica e afetiva para o desenvolvimento pleno da criança."
+  },
+  {
+    "id": 7,
+    "nome": "Prof. Thiago Mendes",
+    "cargo": "Professor",
+    "disciplina": "História e Geografia",
+    "foto": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&q=80",
+    "bio": "Historiador com mestrado em História do Nordeste, apaixonado pela cultura regional."
+  },
+  {
+    "id": 8,
+    "nome": "Profa. Camila Nascimento",
+    "cargo": "Professora",
+    "disciplina": "Inglês",
+    "foto": "https://images.unsplash.com/photo-1554727242-741c14fa561c?w=400&h=400&fit=crop&q=80",
+    "bio": "Certificada pelo Cambridge ESOL, utiliza metodologia comunicativa para ensinar inglês de forma natural."
+  }
+]

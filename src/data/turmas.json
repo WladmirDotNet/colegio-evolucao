@@ -1,0 +1,65 @@
+[
+  {
+    "id": "maternal-i",
+    "nome": "Maternal I",
+    "nivel": "Educação Infantil",
+    "faixa": "1 a 2 anos",
+    "descricao": "Fase de descobertas sensoriais e motoras. Nossas atividades estimulam a coordenação, linguagem e socialização em um ambiente completamente seguro e acolhedor.",
+    "imagem": "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=600&q=80",
+    "cor": "#3ECBB0"
+  },
+  {
+    "id": "maternal-ii",
+    "nome": "Maternal II",
+    "nivel": "Educação Infantil",
+    "faixa": "3 anos",
+    "descricao": "Desenvolvimento da autonomia e criatividade através de brincadeiras pedagógicas, música, artes plásticas e histórias que expandem a imaginação.",
+    "imagem": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&q=80",
+    "cor": "#3ECBB0"
+  },
+  {
+    "id": "pre-escola",
+    "nome": "Pré-Escola",
+    "nivel": "Educação Infantil",
+    "faixa": "4 a 5 anos",
+    "descricao": "Preparação para a alfabetização com foco em consciência fonológica, raciocínio lógico e desenvolvimento das habilidades socioemocionais essenciais.",
+    "imagem": "https://images.unsplash.com/photo-1503676382389-4809596d5290?w=600&q=80",
+    "cor": "#3ECBB0"
+  },
+  {
+    "id": "1-ao-3-ano",
+    "nome": "1º ao 3º Ano",
+    "nivel": "Fundamental I",
+    "faixa": "6 a 8 anos",
+    "descricao": "O ciclo de alfabetização é conduzido com metodologia fônica e construtivista. Aqui, cada criança aprende a ler e escrever no seu próprio ritmo, com acompanhamento individualizado.",
+    "imagem": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80",
+    "cor": "#1B3D3D"
+  },
+  {
+    "id": "4-ao-5-ano",
+    "nome": "4º e 5º Ano",
+    "nivel": "Fundamental I",
+    "faixa": "9 a 10 anos",
+    "descricao": "Consolidação do aprendizado com aprofundamento em todas as disciplinas. Projetos interdisciplinares desenvolvem o pensamento crítico e a capacidade de investigação.",
+    "imagem": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80",
+    "cor": "#1B3D3D"
+  },
+  {
+    "id": "6-ao-7-ano",
+    "nome": "6º e 7º Ano",
+    "nivel": "Fundamental II",
+    "faixa": "11 a 12 anos",
+    "descricao": "Transição para a fase mais complexa do ensino, com introdução de novas disciplinas como Física, Química e Filosofia. Foco no desenvolvimento do protagonismo estudantil.",
+    "imagem": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80",
+    "cor": "#122929"
+  },
+  {
+    "id": "8-ao-9-ano",
+    "nome": "8º e 9º Ano",
+    "nivel": "Fundamental II",
+    "faixa": "13 a 14 anos",
+    "descricao": "Preparação consistente para o Ensino Médio e pré-vestibular. Metodologia focada em raciocínio, argumentação e resolução de problemas complexos.",
+    "imagem": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80",
+    "cor": "#122929"
+  }
+]
