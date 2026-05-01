@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -7,17 +8,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Col 1: Identidade */}
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full bg-brand-accent flex items-center justify-center">
-                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                </svg>
-              </div>
-              <div>
-                <p className="font-bold text-lg leading-none">Colégio Evolução</p>
-                <p className="text-brand-accent text-xs">Pirangi do Norte / RN</p>
-              </div>
+            <div className="mb-4">
+              <Image
+                src="/colegio-evolucao/logo-horizontal-branca.png"
+                alt="Colégio Evolução"
+                width={200}
+                height={55}
+                className="h-12 w-auto"
+              />
             </div>
+            <p className="text-brand-accent text-xs mb-3">Pirangi do Norte / RN</p>
             <p className="text-white/60 text-sm leading-relaxed">
               Onde o futuro começa. Educação de qualidade, do Ensino Infantil ao 9º ano, em um ambiente acolhedor e estimulante.
             </p>

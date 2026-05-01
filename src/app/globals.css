@@ -1,12 +1,15 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-brand-dark: #1B3D3D;
-  --color-brand-dark-2: #122929;
+  /* Azul marinho — cor primária real da marca (texto EVOLUÇÃO) */
+  --color-brand-dark: #1F3B82;
+  --color-brand-dark-2: #162D66;
+  /* Teal — ícone do livro */
   --color-brand-accent: #3ECBB0;
-  --color-brand-accent-2: #2aaa93;
-  --color-brand-light: #E8F7F5;
-  --color-brand-gray: #F7F8F8;
+  --color-brand-accent-2: #009B8C;
+  /* Fundos suaves */
+  --color-brand-light: #EBF3FF;
+  --color-brand-gray: #F7F8FA;
 }
 
 :root {
