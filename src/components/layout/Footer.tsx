@@ -19,7 +19,7 @@ export default function Footer() {
             </div>
             <p className="text-brand-accent text-xs mb-3">Pirangi do Norte / RN</p>
             <p className="text-white/60 text-sm leading-relaxed">
-              Onde o futuro começa. Educação de qualidade, do Ensino Infantil ao 9º ano, em um ambiente acolhedor e estimulante.
+              Onde o futuro começa. Educação de qualidade, do Ensino Infantil ao Ensino Médio, em um ambiente acolhedor e estimulante.
             </p>
           </div>
 
@@ -43,8 +43,9 @@ export default function Footer() {
               </li>
             </ul>
             <p className="mt-4 text-xs text-white/50">
-              Av. Deputado Mácio Marinho, 5013<br />
-              Pirangi do Norte — CEP 59161-250
+              Av. Deputado Márcio Marinho, 5013<br />
+              Pirangi do Norte — Parnamirim/RN<br />
+              CEP 59161-250
             </p>
           </div>
 
@@ -94,7 +95,7 @@ export default function Footer() {
 
         <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/40">
           <p>© {new Date().getFullYear()} Colégio Evolução. Todos os direitos reservados.</p>
-          <p>Pirangi do Norte, Natal — RN</p>
+          <p>Pirangi do Norte — Parnamirim/RN</p>
         </div>
       </div>
     </footer>

@@ -24,21 +24,10 @@ const contatos = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
       </svg>
     ),
-    label: "Telefone 2",
+    label: "WhatsApp Secretaria",
     valor: "(99) 99104-0726",
-    href: "tel:+5599991040726",
-    bg: "bg-brand-dark",
-  },
-  {
-    icon: (
-      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-      </svg>
-    ),
-    label: "Telefone 3",
-    valor: "(99) 99223-9564",
-    href: "tel:+5599992239564",
-    bg: "bg-brand-dark",
+    href: "https://wa.me/5599991040726",
+    bg: "bg-green-600",
   },
 ];
 
@@ -100,9 +89,9 @@ export default function ContatoPage() {
                 </svg>
                 <div>
                   <p className="font-semibold text-brand-dark text-sm">Endereço</p>
-                  <p className="text-gray-600 text-sm">Av. Deputado Mácio Marinho, 5013</p>
-                  <p className="text-gray-600 text-sm">Pirangi do Norte — CEP 59161-250</p>
-                  <p className="text-gray-500 text-xs">Natal / RN</p>
+                  <p className="text-gray-600 text-sm">Av. Deputado Márcio Marinho, 5013</p>
+                  <p className="text-gray-600 text-sm">Pirangi do Norte — Parnamirim/RN</p>
+                  <p className="text-gray-500 text-xs">CEP 59161-250</p>
                 </div>
               </div>
               <div className="flex gap-3 border-t border-gray-200 pt-4">

@@ -5,10 +5,14 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 
-const navLinks = [
+type NavLink = { href: string; label: string; highlight?: boolean };
+
+const navLinks: NavLink[] = [
   { href: "/", label: "Home" },
   { href: "/sobre", label: "Sobre" },
   { href: "/turmas", label: "Turmas" },
+  { href: "/aprova-evolucao", label: "APROVA", highlight: true },
+  { href: "/infraestrutura", label: "Infra" },
   { href: "/equipe", label: "Equipe" },
   { href: "/galeria", label: "Galeria" },
   { href: "/calendario", label: "Calendário" },
@@ -52,31 +56,49 @@ export default function Header() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center gap-1">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`px-3 py-2 rounded text-sm font-medium transition-colors ${
-                  pathname === link.href
-                    ? "text-brand-accent"
-                    : "text-white/80 hover:text-white hover:bg-white/10"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
+          <nav className="hidden xl:flex items-center gap-0.5">
+            {navLinks.map((link) => {
+              const isActive = pathname === link.href;
+              if (link.highlight) {
+                return (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className={`px-3 py-1.5 rounded-md text-xs font-bold uppercase tracking-wider transition-colors ${
+                      isActive
+                        ? "bg-amber-300 text-brand-dark"
+                        : "bg-amber-400/20 text-amber-300 border border-amber-400/40 hover:bg-amber-300 hover:text-brand-dark hover:border-amber-300"
+                    }`}
+                  >
+                    ⭐ {link.label}
+                  </Link>
+                );
+              }
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={`px-2.5 py-2 rounded text-sm font-medium transition-colors ${
+                    isActive
+                      ? "text-brand-accent"
+                      : "text-white/80 hover:text-white hover:bg-white/10"
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
             <Link
               href="/contato"
-              className="ml-3 px-4 py-2 rounded bg-brand-accent text-brand-dark text-sm font-bold hover:bg-white transition-colors"
+              className="ml-2 px-4 py-2 rounded bg-brand-accent text-brand-dark text-sm font-bold hover:bg-white transition-colors"
             >
-              Matrículas
+              Matrícula
             </Link>
           </nav>
 
           {/* Mobile menu button */}
           <button
-            className="lg:hidden text-white p-2"
+            className="xl:hidden text-white p-2"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Abrir menu"
           >
@@ -92,20 +114,39 @@ export default function Header() {
 
         {/* Mobile drawer */}
         {menuOpen && (
-          <div className="lg:hidden pb-4 border-t border-white/20 mt-2 pt-4">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`block px-3 py-3 rounded text-sm font-medium transition-colors ${
-                  pathname === link.href
-                    ? "text-brand-accent bg-white/10"
-                    : "text-white/80 hover:text-white hover:bg-white/10"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
+          <div className="xl:hidden pb-4 border-t border-white/20 mt-2 pt-4">
+            {navLinks.map((link) => {
+              const isActive = pathname === link.href;
+              const labelFull = link.href === "/infraestrutura" ? "Infraestrutura" : link.label;
+              if (link.highlight) {
+                return (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className={`block px-3 py-3 rounded text-sm font-bold transition-colors ${
+                      isActive
+                        ? "bg-amber-300 text-brand-dark"
+                        : "bg-amber-400/20 text-amber-300 border border-amber-400/40"
+                    }`}
+                  >
+                    ⭐ APROVA EVOLUÇÃO — Cursinho IFRN
+                  </Link>
+                );
+              }
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={`block px-3 py-3 rounded text-sm font-medium transition-colors ${
+                    isActive
+                      ? "text-brand-accent bg-white/10"
+                      : "text-white/80 hover:text-white hover:bg-white/10"
+                  }`}
+                >
+                  {labelFull}
+                </Link>
+              );
+            })}
             <Link
               href="/contato"
               className="block mt-3 px-4 py-3 rounded bg-brand-accent text-brand-dark text-sm font-bold text-center hover:bg-white transition-colors"

@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     default: "Colégio Evolução — Onde o futuro começa",
   },
   description:
-    "Colégio Evolução em Pirangi do Norte/RN. Ensino de qualidade do Infantil ao 9º ano, com metodologia diferenciada e ambiente familiar.",
+    "Colégio Evolução em Pirangi do Norte — Parnamirim/RN. Ensino de qualidade do Infantil ao Ensino Médio, com Cursinho Preparatório IFRN APROVA EVOLUÇÃO.",
   openGraph: {
     title: "Colégio Evolução — Onde o futuro começa",
     description:
-      "Ensino de qualidade do Infantil ao 9º ano em Pirangi do Norte, RN.",
+      "Ensino de qualidade do Infantil ao Ensino Médio em Pirangi do Norte — Parnamirim/RN.",
     locale: "pt_BR",
     type: "website",
   },

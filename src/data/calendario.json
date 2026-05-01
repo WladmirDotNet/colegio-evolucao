@@ -1,79 +1,104 @@
-[
-  {
-    "mes": "Janeiro",
-    "eventos": [
-      { "titulo": "Início do Ano Letivo 2026", "data": "2026-01-26", "tipo": "letivo", "descricao": "Retorno das aulas para todos os anos" },
-      { "titulo": "Reunião de Pais e Mestres", "data": "2026-01-28", "tipo": "reuniao", "descricao": "Apresentação do plano pedagógico do ano" }
-    ]
-  },
-  {
-    "mes": "Fevereiro",
-    "eventos": [
-      { "titulo": "Carnaval — Recesso", "data": "2026-02-16", "tipo": "feriado", "descricao": "Recesso de Carnaval (16 a 18/02)" },
-      { "titulo": "Semana de Projetos Interdisciplinares", "data": "2026-02-23", "tipo": "evento", "descricao": "Apresentação dos projetos bimestrais" }
-    ]
-  },
-  {
-    "mes": "Março",
-    "eventos": [
-      { "titulo": "Avaliações do 1º Bimestre", "data": "2026-03-23", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas" },
-      { "titulo": "Entrega de Boletins", "data": "2026-03-31", "tipo": "reuniao", "descricao": "Entrega de boletins com reunião de pais" }
-    ]
-  },
-  {
-    "mes": "Abril",
-    "eventos": [
-      { "titulo": "Semana Santa — Recesso", "data": "2026-04-02", "tipo": "feriado", "descricao": "Recesso de Semana Santa (02 a 05/04)" },
-      { "titulo": "Festa do Folclore", "data": "2026-04-22", "tipo": "evento", "descricao": "Apresentações culturais e folclóricas" }
-    ]
-  },
-  {
-    "mes": "Maio",
-    "eventos": [
-      { "titulo": "Dia das Mães", "data": "2026-05-09", "tipo": "evento", "descricao": "Celebração especial para as mães" },
-      { "titulo": "Avaliações do 2º Bimestre", "data": "2026-05-25", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas" }
-    ]
-  },
-  {
-    "mes": "Junho",
-    "eventos": [
-      { "titulo": "Festa Junina", "data": "2026-06-13", "tipo": "evento", "descricao": "Nossa tradicional Festa Junina com quadrilha e forró" },
-      { "titulo": "Recesso Julho", "data": "2026-06-29", "tipo": "feriado", "descricao": "Início do recesso de julho (29/06 a 17/07)" }
-    ]
-  },
-  {
-    "mes": "Agosto",
-    "eventos": [
-      { "titulo": "Retorno do Recesso", "data": "2026-08-03", "tipo": "letivo", "descricao": "Retorno às aulas após recesso de julho" },
-      { "titulo": "Avaliações do 3º Bimestre", "data": "2026-08-24", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas" }
-    ]
-  },
-  {
-    "mes": "Setembro",
-    "eventos": [
-      { "titulo": "Semana da Pátria", "data": "2026-09-07", "tipo": "evento", "descricao": "Desfile e atividades cívicas" },
-      { "titulo": "Olimpíadas Internas", "data": "2026-09-14", "tipo": "evento", "descricao": "Competições esportivas entre as turmas" }
-    ]
-  },
-  {
-    "mes": "Outubro",
-    "eventos": [
-      { "titulo": "Semana da Criança", "data": "2026-10-12", "tipo": "evento", "descricao": "Atividades especiais de comemoração" },
-      { "titulo": "Abertura de Matrículas 2027", "data": "2026-10-19", "tipo": "matricula", "descricao": "Início das inscrições para o ano letivo 2027" }
-    ]
-  },
-  {
-    "mes": "Novembro",
-    "eventos": [
-      { "titulo": "Avaliações do 4º Bimestre", "data": "2026-11-09", "tipo": "avaliacao", "descricao": "Provas e atividades avaliativas finais" },
-      { "titulo": "Encerramento de Matrículas 2027", "data": "2026-11-30", "tipo": "matricula", "descricao": "Último dia para renovação de matrículas" }
-    ]
-  },
-  {
-    "mes": "Dezembro",
-    "eventos": [
-      { "titulo": "Formatura do 9º Ano", "data": "2026-12-04", "tipo": "evento", "descricao": "Cerimônia de formatura dos alunos do 9º ano" },
-      { "titulo": "Último Dia Letivo", "data": "2026-12-18", "tipo": "letivo", "descricao": "Encerramento do ano letivo 2026" }
-    ]
-  }
-]
+{
+  "bimestres": [
+    {
+      "numero": 1,
+      "periodo": "26 de janeiro a 27 de março de 2026",
+      "dataInicio": "2026-01-26",
+      "dataFim": "2026-03-27",
+      "avaliacoes": [
+        { "tipo": "Trabalhos", "datas": "16 a 20 de março" },
+        { "tipo": "I Simulado", "datas": "27 de fevereiro" },
+        { "tipo": "II Simulado", "datas": "20 de março" },
+        { "tipo": "Provas", "datas": "23 a 27 de março" }
+      ],
+      "plantao": "10 de abril de 2026"
+    },
+    {
+      "numero": 2,
+      "periodo": "30 de março a 03 de julho de 2026",
+      "dataInicio": "2026-03-30",
+      "dataFim": "2026-07-03",
+      "avaliacoes": [
+        { "tipo": "Trabalhos", "datas": "15 a 19 de junho" },
+        { "tipo": "I Simulado", "datas": "22 de maio" },
+        { "tipo": "II Simulado", "datas": "19 de junho" },
+        { "tipo": "Provas", "datas": "22 a 29 de junho" }
+      ],
+      "plantao": "02 de julho de 2026"
+    },
+    {
+      "numero": 3,
+      "periodo": "20 de julho a 25 de setembro de 2026",
+      "dataInicio": "2026-07-20",
+      "dataFim": "2026-09-25",
+      "avaliacoes": [
+        { "tipo": "Trabalhos", "datas": "07 a 11 de setembro" },
+        { "tipo": "I Simulado", "datas": "14 de agosto" },
+        { "tipo": "II Simulado", "datas": "18 de setembro" },
+        { "tipo": "Provas", "datas": "21 a 25 de setembro" }
+      ],
+      "plantao": "02 de outubro de 2026"
+    },
+    {
+      "numero": 4,
+      "periodo": "28 de setembro a 18 de dezembro de 2026",
+      "dataInicio": "2026-09-28",
+      "dataFim": "2026-12-18",
+      "final": true,
+      "avaliacoes": [
+        { "tipo": "Trabalhos", "datas": "23 a 27 de novembro" },
+        { "tipo": "I Simulado Final", "datas": "23 de outubro" },
+        { "tipo": "II Simulado", "datas": "19 de novembro" },
+        { "tipo": "Provas finais", "datas": "07 a 11 de dezembro" },
+        { "tipo": "Provas de recuperação", "datas": "14 a 16 de dezembro" }
+      ],
+      "entregaResultados": [
+        { "etapa": "Educação Infantil", "data": "17/12" },
+        { "etapa": "Ensino Fundamental I", "data": "18/12 — a partir das 18h" },
+        { "etapa": "Ensino Fundamental II", "data": "18/12 — turno matutino" }
+      ]
+    }
+  ],
+  "datasEspeciais": [
+    {
+      "data": "2026-02-12",
+      "titulo": "Baile de Máscara",
+      "descricao": "Evento exclusivo para os estudantes da escola"
+    },
+    {
+      "data": "2026-02-13",
+      "titulo": "Bloquinho da Evolução",
+      "descricao": "Bloquinho de carnaval — a partir das 15h"
+    },
+    {
+      "data": "2026-04-01",
+      "titulo": "Encenação da Paixão de Cristo",
+      "descricao": "Tema: \"Jesus, Caminho de Amor, Perdão e Salvação\""
+    },
+    {
+      "data": "2026-05-09",
+      "titulo": "Dia das Mães",
+      "descricao": "Celebração para Ensino Fundamental I, II e Ensino Médio"
+    },
+    {
+      "data": "2026-06-23",
+      "titulo": "São João Interno",
+      "descricao": "Festa junina interna da escola"
+    },
+    {
+      "data": "2026-07-04",
+      "titulo": "V São João da Evolução",
+      "descricao": "Tema: \"Do Sertão ao Litoral: Um Nordeste de Forró, Fé e Tradição\""
+    },
+    {
+      "data": "2026-08-08",
+      "titulo": "Dia dos Pais",
+      "descricao": "Celebração especial para os pais"
+    },
+    {
+      "data": "2026-09-04",
+      "titulo": "Desfile Cívico",
+      "descricao": "Tema: \"Entre Redes e Ondas: O Nordeste Vivo do Litoral de Parnamirim\""
+    }
+  ]
+}

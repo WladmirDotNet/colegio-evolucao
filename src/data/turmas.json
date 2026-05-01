@@ -1,65 +1,77 @@
 [
   {
-    "id": "maternal-i",
-    "nome": "Maternal I",
+    "id": "educacao-infantil",
+    "nome": "Educação Infantil",
     "nivel": "Educação Infantil",
-    "faixa": "1 a 2 anos",
-    "descricao": "Fase de descobertas sensoriais e motoras. Nossas atividades estimulam a coordenação, linguagem e socialização em um ambiente completamente seguro e acolhedor.",
-    "imagem": "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=600&q=80",
-    "cor": "#3ECBB0"
+    "faixa": "1 a 5 anos",
+    "turmas": [
+      { "label": "Nível II", "turnos": ["Vespertino"] },
+      { "label": "Nível III", "turnos": ["Matutino", "Vespertino"] },
+      { "label": "Nível IV", "turnos": ["Matutino", "Vespertino"] },
+      { "label": "Nível V", "turnos": ["Matutino", "Vespertino"] }
+    ],
+    "descricao": "Fase de descobertas, afeto e construção das primeiras aprendizagens. Aulas lúdicas, atividades sensoriais, musicalização e desenvolvimento da autonomia em ambiente seguro e acolhedor.",
+    "imagem": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=800&q=85",
+    "cor": "#3ECBB0",
+    "destaque": false
   },
   {
-    "id": "maternal-ii",
-    "nome": "Maternal II",
-    "nivel": "Educação Infantil",
-    "faixa": "3 anos",
-    "descricao": "Desenvolvimento da autonomia e criatividade através de brincadeiras pedagógicas, música, artes plásticas e histórias que expandem a imaginação.",
-    "imagem": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&q=80",
-    "cor": "#3ECBB0"
+    "id": "fundamental-1",
+    "nome": "Ensino Fundamental I",
+    "nivel": "Ensino Fundamental",
+    "faixa": "6 a 10 anos",
+    "turmas": [
+      { "label": "1º ano", "turnos": ["Vespertino"] },
+      { "label": "2º ano", "turnos": ["Vespertino"] },
+      { "label": "3º ano", "turnos": ["Matutino", "Vespertino"] },
+      { "label": "4º ano", "turnos": ["Matutino", "Vespertino"] },
+      { "label": "5º ano", "turnos": ["Matutino", "Vespertino"] }
+    ],
+    "descricao": "Ciclo de alfabetização e consolidação das competências básicas. Metodologia ativa que respeita o ritmo de cada criança, com acompanhamento pedagógico contínuo e projetos interdisciplinares.",
+    "imagem": "https://images.unsplash.com/photo-1503676382389-4809596d5290?w=800&q=85",
+    "cor": "#1F3B82",
+    "destaque": false
   },
   {
-    "id": "pre-escola",
-    "nome": "Pré-Escola",
-    "nivel": "Educação Infantil",
-    "faixa": "4 a 5 anos",
-    "descricao": "Preparação para a alfabetização com foco em consciência fonológica, raciocínio lógico e desenvolvimento das habilidades socioemocionais essenciais.",
-    "imagem": "https://images.unsplash.com/photo-1503676382389-4809596d5290?w=600&q=80",
-    "cor": "#3ECBB0"
+    "id": "fundamental-2",
+    "nome": "Ensino Fundamental II",
+    "nivel": "Ensino Fundamental",
+    "faixa": "11 a 14 anos",
+    "turmas": [
+      { "label": "6º ano", "turnos": ["Matutino"] },
+      { "label": "7º ano", "turnos": ["Matutino"] },
+      { "label": "8º ano", "turnos": ["Matutino"] },
+      { "label": "9º ano", "turnos": ["Matutino"] }
+    ],
+    "descricao": "Aprofundamento em todas as áreas do conhecimento, com foco no desenvolvimento do pensamento crítico, protagonismo estudantil e preparação consistente para o Ensino Médio.",
+    "imagem": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=85",
+    "cor": "#162D66",
+    "destaque": false
   },
   {
-    "id": "1-ao-3-ano",
-    "nome": "1º ao 3º Ano",
-    "nivel": "Fundamental I",
-    "faixa": "6 a 8 anos",
-    "descricao": "O ciclo de alfabetização é conduzido com metodologia fônica e construtivista. Aqui, cada criança aprende a ler e escrever no seu próprio ritmo, com acompanhamento individualizado.",
-    "imagem": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80",
-    "cor": "#1B3D3D"
+    "id": "ensino-medio",
+    "nome": "Ensino Médio",
+    "nivel": "Ensino Médio",
+    "faixa": "A partir de 15 anos",
+    "turmas": [
+      { "label": "1º ano", "turnos": ["Matutino"] }
+    ],
+    "descricao": "Etapa que consolida a formação básica e abre caminhos para o futuro acadêmico e profissional. Currículo robusto com simulados regulares, redação e foco em vestibulares e ENEM.",
+    "imagem": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=85",
+    "cor": "#0D1B47",
+    "destaque": false
   },
   {
-    "id": "4-ao-5-ano",
-    "nome": "4º e 5º Ano",
-    "nivel": "Fundamental I",
-    "faixa": "9 a 10 anos",
-    "descricao": "Consolidação do aprendizado com aprofundamento em todas as disciplinas. Projetos interdisciplinares desenvolvem o pensamento crítico e a capacidade de investigação.",
-    "imagem": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80",
-    "cor": "#1B3D3D"
-  },
-  {
-    "id": "6-ao-7-ano",
-    "nome": "6º e 7º Ano",
-    "nivel": "Fundamental II",
-    "faixa": "11 a 12 anos",
-    "descricao": "Transição para a fase mais complexa do ensino, com introdução de novas disciplinas como Física, Química e Filosofia. Foco no desenvolvimento do protagonismo estudantil.",
-    "imagem": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80",
-    "cor": "#122929"
-  },
-  {
-    "id": "8-ao-9-ano",
-    "nome": "8º e 9º Ano",
-    "nivel": "Fundamental II",
-    "faixa": "13 a 14 anos",
-    "descricao": "Preparação consistente para o Ensino Médio e pré-vestibular. Metodologia focada em raciocínio, argumentação e resolução de problemas complexos.",
-    "imagem": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80",
-    "cor": "#122929"
+    "id": "aprova-evolucao",
+    "nome": "APROVA EVOLUÇÃO",
+    "nivel": "Cursinho Preparatório",
+    "faixa": "Concluintes do 9º ano",
+    "turmas": [
+      { "label": "Cursinho IFRN", "turnos": ["Vespertino"] }
+    ],
+    "descricao": "Cursinho preparatório intensivo para o IFRN — Instituto Federal do Rio Grande do Norte. Conteúdo completo, simulados, plantões de dúvidas e suporte pedagógico para a aprovação.",
+    "imagem": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=85",
+    "cor": "#3ECBB0",
+    "destaque": true
   }
 ]

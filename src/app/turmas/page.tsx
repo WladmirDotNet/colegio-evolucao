@@ -3,11 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import AnimatedSection from "@/components/shared/AnimatedSection";
 import SectionTitle from "@/components/shared/SectionTitle";
+import EnrollmentCTA from "@/components/home/EnrollmentCTA";
 import turmas from "@/data/turmas.json";
 
-export const metadata: Metadata = { title: "Turmas e Séries" };
-
-const niveis = ["Educação Infantil", "Fundamental I", "Fundamental II"];
+export const metadata: Metadata = { title: "Turmas e Cursos" };
 
 export default function TurmasPage() {
   return (
@@ -21,59 +20,160 @@ export default function TurmasPage() {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-brand-dark/80" />
+        <div className="absolute inset-0 bg-brand-dark/85" />
         <div className="relative text-center text-white z-10 px-4">
           <p className="text-brand-accent text-sm font-semibold uppercase tracking-widest mb-3">Nossos cursos</p>
-          <h1 className="text-4xl md:text-5xl font-bold">Turmas e Séries</h1>
+          <h1 className="text-4xl md:text-5xl font-bold">Turmas e Cursos</h1>
+          <p className="text-white/70 text-base mt-3 max-w-xl mx-auto">
+            Do Ensino Infantil ao Ensino Médio, com cursinho preparatório para o IFRN.
+          </p>
         </div>
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        {niveis.map((nivel) => {
-          const turmasNivel = turmas.filter((t) => t.nivel === nivel);
-          return (
-            <div key={nivel} className="mb-20">
-              <AnimatedSection className="mb-10">
-                <div className="flex items-center gap-4">
-                  <div className="h-0.5 w-12 bg-brand-accent" />
-                  <SectionTitle tag={nivel} title={nivel} />
-                </div>
-              </AnimatedSection>
+        <AnimatedSection className="mb-12 text-center">
+          <SectionTitle
+            tag="Oferta Pedagógica"
+            title="Conheça nossas turmas"
+            subtitle="Distribuídas em dois turnos (matutino e vespertino), com estrutura adequada para cada faixa etária."
+            centered
+          />
+        </AnimatedSection>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {turmasNivel.map((turma, i) => (
-                  <AnimatedSection key={turma.id} delay={i * 0.1}>
-                    <div className="rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 group">
-                      <div className="relative h-48">
-                        <Image
-                          src={turma.imagem}
-                          alt={turma.nome}
-                          fill
-                          className="object-cover group-hover:scale-105 transition-transform duration-500"
-                        />
-                        <div className="absolute inset-0" style={{ backgroundColor: turma.cor + "CC" }} />
-                        <div className="absolute bottom-0 left-0 right-0 p-5">
-                          <h3 className="text-white font-bold text-xl">{turma.nome}</h3>
-                          <p className="text-white/80 text-sm">{turma.faixa}</p>
-                        </div>
-                      </div>
-                      <div className="p-6">
-                        <p className="text-gray-600 text-sm leading-relaxed mb-5">{turma.descricao}</p>
-                        <Link
-                          href="/contato"
-                          className="inline-block px-5 py-2 rounded-lg bg-brand-light text-brand-dark text-sm font-semibold hover:bg-brand-accent transition-colors"
-                        >
-                          Saber mais sobre esta turma
-                        </Link>
+        <div className="space-y-10">
+          {turmas.map((turma, i) => (
+            <AnimatedSection key={turma.id} delay={i * 0.08}>
+              <div
+                className={`rounded-3xl overflow-hidden border shadow-sm hover:shadow-xl transition-all duration-300 ${
+                  turma.destaque
+                    ? "border-brand-accent ring-2 ring-brand-accent/30 bg-gradient-to-br from-brand-dark to-brand-dark-2"
+                    : "border-gray-100 bg-white"
+                }`}
+              >
+                <div className="grid grid-cols-1 lg:grid-cols-5 gap-0">
+                  {/* Imagem */}
+                  <div className="lg:col-span-2 relative h-64 lg:h-auto min-h-[280px]">
+                    <Image
+                      src={turma.imagem}
+                      alt={turma.nome}
+                      fill
+                      className="object-cover"
+                    />
+                    <div
+                      className="absolute inset-0"
+                      style={{ backgroundColor: turma.cor + "AA" }}
+                    />
+                    <div className="absolute inset-0 flex flex-col justify-end p-6">
+                      {turma.destaque && (
+                        <span className="self-start mb-3 px-3 py-1 rounded-full bg-brand-accent text-brand-dark text-xs font-bold uppercase tracking-wider">
+                          ⭐ Destaque
+                        </span>
+                      )}
+                      <p className="text-white/80 text-xs font-semibold uppercase tracking-widest mb-1">
+                        {turma.nivel}
+                      </p>
+                      <h2 className="text-white text-3xl font-bold leading-tight">
+                        {turma.nome}
+                      </h2>
+                      <p className="text-white/80 text-sm mt-1">{turma.faixa}</p>
+                    </div>
+                  </div>
+
+                  {/* Conteúdo */}
+                  <div className="lg:col-span-3 p-8">
+                    <p
+                      className={`text-base leading-relaxed mb-6 ${
+                        turma.destaque ? "text-white/80" : "text-gray-600"
+                      }`}
+                    >
+                      {turma.descricao}
+                    </p>
+
+                    {/* Turmas e turnos */}
+                    <div className="mb-6">
+                      <p
+                        className={`text-xs font-bold uppercase tracking-widest mb-3 ${
+                          turma.destaque ? "text-brand-accent" : "text-gray-400"
+                        }`}
+                      >
+                        Turmas oferecidas
+                      </p>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        {turma.turmas.map((t) => (
+                          <div
+                            key={t.label}
+                            className={`flex items-center justify-between gap-3 px-4 py-2.5 rounded-lg ${
+                              turma.destaque
+                                ? "bg-white/10 border border-white/20"
+                                : "bg-brand-gray border border-gray-100"
+                            }`}
+                          >
+                            <span
+                              className={`font-semibold text-sm ${
+                                turma.destaque ? "text-white" : "text-brand-dark"
+                              }`}
+                            >
+                              {t.label}
+                            </span>
+                            <div className="flex gap-1">
+                              {t.turnos.map((turno) => (
+                                <span
+                                  key={turno}
+                                  className={`text-xs px-2 py-0.5 rounded ${
+                                    turno === "Matutino"
+                                      ? "bg-amber-100 text-amber-800"
+                                      : "bg-indigo-100 text-indigo-800"
+                                  }`}
+                                  title={turno}
+                                >
+                                  {turno === "Matutino" ? "🌅 M" : "🌆 V"}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
                       </div>
                     </div>
-                  </AnimatedSection>
-                ))}
+
+                    {/* CTA */}
+                    {turma.destaque ? (
+                      <Link
+                        href="/aprova-evolucao"
+                        className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-accent text-brand-dark text-sm font-bold hover:bg-white transition-colors"
+                      >
+                        Conheça o APROVA EVOLUÇÃO →
+                      </Link>
+                    ) : (
+                      <Link
+                        href="/contato"
+                        className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-light text-brand-dark text-sm font-semibold hover:bg-brand-accent transition-colors"
+                      >
+                        Saber mais sobre esta etapa →
+                      </Link>
+                    )}
+                  </div>
+                </div>
               </div>
-            </div>
-          );
-        })}
+            </AnimatedSection>
+          ))}
+        </div>
+
+        {/* Legenda turnos */}
+        <AnimatedSection className="mt-12 text-center">
+          <div className="inline-flex flex-wrap items-center justify-center gap-6 px-6 py-4 rounded-xl bg-brand-gray border border-gray-100">
+            <span className="flex items-center gap-2 text-sm text-gray-600">
+              <span className="text-xs px-2 py-0.5 rounded bg-amber-100 text-amber-800">🌅 M</span>
+              Matutino
+            </span>
+            <span className="flex items-center gap-2 text-sm text-gray-600">
+              <span className="text-xs px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">🌆 V</span>
+              Vespertino
+            </span>
+          </div>
+        </AnimatedSection>
       </div>
+
+      <EnrollmentCTA />
     </>
   );
 }

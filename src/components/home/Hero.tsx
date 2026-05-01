@@ -38,8 +38,8 @@ export default function Hero() {
         </h1>
 
         <p className="text-lg md:text-xl text-white/75 max-w-2xl mx-auto mb-10 leading-relaxed">
-          Do Ensino Infantil ao 9º ano, o Colégio Evolução oferece educação de
-          excelência em um ambiente familiar e acolhedor, em Pirangi do Norte/RN.
+          Do Ensino Infantil ao Ensino Médio, com o cursinho preparatório
+          APROVA EVOLUÇÃO. Em Pirangi do Norte — Parnamirim/RN.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

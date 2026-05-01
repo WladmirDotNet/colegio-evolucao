@@ -5,9 +5,9 @@ import { useRef } from "react";
 
 const stats = [
   { value: "2022", label: "Fundada em", suffix: "" },
-  { value: "300+", label: "Alunos matriculados", suffix: "" },
-  { value: "20+", label: "Professores especializados", suffix: "" },
-  { value: "9", label: "Anos de ensino", suffix: "º ano" },
+  { value: "400+", label: "Alunos matriculados em 2026", suffix: "" },
+  { value: "19", label: "Salas de aula climatizadas", suffix: "" },
+  { value: "2", label: "Prédios integrados", suffix: "" },
 ];
 
 export default function StatsBar() {
