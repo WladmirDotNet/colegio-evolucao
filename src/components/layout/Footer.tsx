@@ -8,16 +8,23 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Col 1: Identidade */}
           <div>
-            <div className="mb-4">
+            <div className="flex items-center gap-3 mb-4">
               <Image
-                src="/colegio-evolucao/logo-horizontal-branca.png"
-                alt="Colégio Evolução"
-                width={200}
-                height={55}
+                src="/colegio-evolucao/logo-icone.png"
+                alt=""
+                width={56}
+                height={50}
                 className="h-12 w-auto"
               />
+              <Image
+                src="/colegio-evolucao/logo-texto-branco.png"
+                alt="Colégio Evolução"
+                width={180}
+                height={40}
+                className="h-8 w-auto"
+              />
             </div>
-            <p className="text-brand-accent text-xs mb-3">Pirangi do Norte / RN</p>
+            <p className="text-brand-accent text-xs mb-3">Pirangi do Norte — Parnamirim/RN</p>
             <p className="text-white/60 text-sm leading-relaxed">
               Onde o futuro começa. Educação de qualidade, do Ensino Infantil ao Ensino Médio, em um ambiente acolhedor e estimulante.
             </p>
