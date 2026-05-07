@@ -1,66 +1,297 @@
 [
   {
     "id": 1,
-    "nome": "Dra. Ana Paula Ferreira",
-    "cargo": "Diretora",
-    "disciplina": "Gestão Escolar",
-    "foto": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop&q=80",
-    "bio": "Pedagoga com 15 anos de experiência em gestão escolar e educação infantil."
+    "nome": "Jessica",
+    "cargo": "Coordenadora",
+    "disciplina": "Coordenação Pedagógica",
+    "foto": "/equipe/jessica-coord.jpg",
+    "bio": "Responsável pela coordenação pedagógica, acompanhando o desenvolvimento de toda a equipe e dos alunos.",
+    "categoria": "coordenacao"
   },
+
   {
     "id": 2,
-    "nome": "Prof. Carlos Eduardo Lima",
-    "cargo": "Coordenador Pedagógico",
-    "disciplina": "Coordenação",
-    "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80",
-    "bio": "Especialista em currículo e avaliação, com foco em metodologias ativas de aprendizagem."
+    "nome": "Amanda",
+    "cargo": "Professora",
+    "disciplina": "Educação Infantil — Nível II",
+    "foto": "/equipe/amanda-nivel2.jpg",
+    "bio": "Educadora dedicada ao desenvolvimento dos pequenos do Nível II, com foco no acolhimento e nas primeiras descobertas.",
+    "categoria": "infantil"
   },
   {
     "id": 3,
-    "nome": "Profa. Mariana Souza",
+    "nome": "Stefania",
     "cargo": "Professora",
-    "disciplina": "Português e Literatura",
-    "foto": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&q=80",
-    "bio": "Letras pela UFRN, apaixonada por promover o amor à leitura desde os primeiros anos."
+    "disciplina": "Educação Infantil — Nível III",
+    "foto": "/equipe/stefania.jpg",
+    "bio": "Apaixonada pela educação infantil, conduz as crianças do Nível III em uma rotina lúdica e afetiva.",
+    "categoria": "infantil"
   },
   {
     "id": 4,
-    "nome": "Prof. Roberto Almeida",
-    "cargo": "Professor",
-    "disciplina": "Matemática",
-    "foto": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&h=400&fit=crop&q=80",
-    "bio": "Mestre em Educação Matemática, especializado em tornar a matemática acessível e divertida."
+    "nome": "Rayane",
+    "cargo": "Professora",
+    "disciplina": "Educação Infantil — Nível III",
+    "foto": "/equipe/rayane.jpg",
+    "bio": "Atua no Nível III estimulando a curiosidade e o aprendizado por meio de atividades dinâmicas.",
+    "categoria": "infantil"
   },
   {
     "id": 5,
-    "nome": "Profa. Juliana Costa",
+    "nome": "Nicolly",
     "cargo": "Professora",
-    "disciplina": "Ciências e Biologia",
-    "foto": "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=400&h=400&fit=crop&q=80",
-    "bio": "Bióloga com especialização em Educação Ambiental, coordena o projeto de horta escolar."
+    "disciplina": "Educação Infantil — Nível IV",
+    "foto": "/equipe/nicolly.jpg",
+    "bio": "Conduz a turma do Nível IV com carinho, preparando os alunos para a próxima etapa da vida escolar.",
+    "categoria": "infantil"
   },
   {
     "id": 6,
-    "nome": "Profa. Fernanda Rodrigues",
+    "nome": "Victoria",
     "cargo": "Professora",
-    "disciplina": "Educação Infantil",
-    "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&q=80",
-    "bio": "Especialista em Educação Infantil com abordagem lúdica e afetiva para o desenvolvimento pleno da criança."
+    "disciplina": "Educação Infantil — Nível V",
+    "foto": "/equipe/victoria.jpg",
+    "bio": "Acompanha as crianças do Nível V no importante processo de transição para o Ensino Fundamental.",
+    "categoria": "infantil"
   },
+
   {
     "id": 7,
-    "nome": "Prof. Thiago Mendes",
-    "cargo": "Professor",
-    "disciplina": "História e Geografia",
-    "foto": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&q=80",
-    "bio": "Historiador com mestrado em História do Nordeste, apaixonado pela cultura regional."
+    "nome": "Priscila",
+    "cargo": "Professora",
+    "disciplina": "1º Ano",
+    "foto": "/equipe/priscila.jpg",
+    "bio": "Acolhe os alunos no início da alfabetização, criando uma base sólida para toda a vida escolar.",
+    "categoria": "fundamental1"
   },
   {
     "id": 8,
-    "nome": "Profa. Camila Nascimento",
+    "nome": "Izabelle",
     "cargo": "Professora",
+    "disciplina": "2º Ano",
+    "foto": "/equipe/izabelle.jpg",
+    "bio": "Conduz as turmas do 2º ano consolidando a alfabetização com leveza e dedicação.",
+    "categoria": "fundamental1"
+  },
+  {
+    "id": 9,
+    "nome": "Myvia",
+    "cargo": "Professora",
+    "disciplina": "2º Ano",
+    "foto": "/equipe/myvia.jpg",
+    "bio": "Trabalha com os alunos do 2º ano fortalecendo o gosto pela leitura e pela escrita.",
+    "categoria": "fundamental1"
+  },
+  {
+    "id": 10,
+    "nome": "Silvana",
+    "cargo": "Professora",
+    "disciplina": "3º Ano",
+    "foto": "/equipe/silvana.jpg",
+    "bio": "Educadora experiente, leva os alunos do 3º ano a novas descobertas a cada dia.",
+    "categoria": "fundamental1"
+  },
+  {
+    "id": 11,
+    "nome": "Laura",
+    "cargo": "Professora",
+    "disciplina": "3º e 5º Ano",
+    "foto": "/equipe/laura.jpg",
+    "bio": "Atua nas turmas do 3º e 5º ano, conectando os alunos a conteúdos significativos e desafiadores.",
+    "categoria": "fundamental1"
+  },
+  {
+    "id": 12,
+    "nome": "Elida",
+    "cargo": "Professora",
+    "disciplina": "4º Ano",
+    "foto": "/equipe/elida.jpg",
+    "bio": "Conduz a turma do 4º ano com firmeza e afeto, valorizando a autonomia dos alunos.",
+    "categoria": "fundamental1"
+  },
+  {
+    "id": 13,
+    "nome": "Alice",
+    "cargo": "Professora",
+    "disciplina": "5º Ano",
+    "foto": "/equipe/alice.jpg",
+    "bio": "Prepara os alunos do 5º ano para a transição ao Fundamental II com confiança e maturidade.",
+    "categoria": "fundamental1"
+  },
+
+  {
+    "id": 14,
+    "nome": "Ana Julia",
+    "cargo": "Professora",
+    "disciplina": "Língua Portuguesa",
+    "foto": "/equipe/ana-julia.jpg",
+    "bio": "Apaixonada pelas letras, incentiva a leitura, a escrita e a expressão dos alunos.",
+    "categoria": "fundamental2"
+  },
+  {
+    "id": 15,
+    "nome": "Katarina",
+    "cargo": "Professora",
+    "disciplina": "Matemática",
+    "foto": "/equipe/katarina.jpg",
+    "bio": "Torna a matemática acessível e significativa, conectando os conteúdos ao cotidiano dos alunos.",
+    "categoria": "fundamental2"
+  },
+  {
+    "id": 16,
+    "nome": "Erica",
+    "cargo": "Professora",
+    "disciplina": "História",
+    "foto": "/equipe/erica.jpg",
+    "bio": "Conduz os alunos por uma jornada pela História, despertando a consciência crítica.",
+    "categoria": "fundamental2"
+  },
+  {
+    "id": 17,
+    "nome": "Lucas",
+    "cargo": "Professor",
+    "disciplina": "Geografia",
+    "foto": "/equipe/lucas.jpg",
+    "bio": "Mostra como a Geografia explica o mundo, despertando o olhar atento dos estudantes.",
+    "categoria": "fundamental2"
+  },
+  {
+    "id": 18,
+    "nome": "Jessica",
+    "cargo": "Professora",
+    "disciplina": "Ciências",
+    "foto": "/equipe/jessica-ciencias.jpg",
+    "bio": "Estimula a curiosidade científica, conduzindo experiências e descobertas em sala.",
+    "categoria": "fundamental2"
+  },
+  {
+    "id": 19,
+    "nome": "Rogério",
+    "cargo": "Professor",
     "disciplina": "Inglês",
-    "foto": "https://images.unsplash.com/photo-1554727242-741c14fa561c?w=400&h=400&fit=crop&q=80",
-    "bio": "Certificada pelo Cambridge ESOL, utiliza metodologia comunicativa para ensinar inglês de forma natural."
+    "foto": "/equipe/rogerio.jpg",
+    "bio": "Apresenta o inglês de forma natural e comunicativa, ampliando os horizontes dos alunos.",
+    "categoria": "fundamental2"
+  },
+  {
+    "id": 20,
+    "nome": "Renan",
+    "cargo": "Professor",
+    "disciplina": "Educação Física",
+    "foto": "/equipe/renan.jpg",
+    "bio": "Promove o movimento, o trabalho em equipe e a saúde através do esporte e das brincadeiras.",
+    "categoria": "fundamental2"
+  },
+
+  {
+    "id": 21,
+    "nome": "Gleiciane",
+    "cargo": "Professora",
+    "disciplina": "Atendimento Educacional Especializado",
+    "foto": "/equipe/gleiciane.jpg",
+    "bio": "Responsável pelo AEE, garantindo um olhar individualizado e inclusivo para cada aluno.",
+    "categoria": "aee"
+  },
+
+  {
+    "id": 22,
+    "nome": "Lavínia",
+    "cargo": "Auxiliar de Sala",
+    "disciplina": "",
+    "foto": "/equipe/lavinia.jpg",
+    "bio": "Apoia o trabalho em sala, garantindo uma rotina acolhedora e organizada para os alunos.",
+    "categoria": "auxiliar"
+  },
+  {
+    "id": 23,
+    "nome": "Jhully",
+    "cargo": "Auxiliar de Sala",
+    "disciplina": "",
+    "foto": "/equipe/jhully.jpg",
+    "bio": "Acompanha as turmas com atenção e cuidado, sempre disponível para os pequenos.",
+    "categoria": "auxiliar"
+  },
+  {
+    "id": 24,
+    "nome": "Thazya",
+    "cargo": "Auxiliar de Sala",
+    "disciplina": "",
+    "foto": "/equipe/thazya.jpg",
+    "bio": "Auxilia a equipe pedagógica oferecendo suporte direto às crianças no dia a dia.",
+    "categoria": "auxiliar"
+  },
+  {
+    "id": 25,
+    "nome": "Vitória",
+    "cargo": "Auxiliar de Sala",
+    "disciplina": "",
+    "foto": "/equipe/vitoria.jpg",
+    "bio": "Atua junto às professoras criando um ambiente seguro e afetivo para a turma.",
+    "categoria": "auxiliar"
+  },
+  {
+    "id": 26,
+    "nome": "Isabel",
+    "cargo": "Auxiliar de Sala",
+    "disciplina": "",
+    "foto": "/equipe/isabel.jpg",
+    "bio": "Dedicada ao acolhimento dos alunos, auxiliando em todas as atividades da rotina escolar.",
+    "categoria": "auxiliar"
+  },
+  {
+    "id": 27,
+    "nome": "Bruno",
+    "cargo": "Auxiliar de Sala",
+    "disciplina": "",
+    "foto": "/equipe/bruno.jpg",
+    "bio": "Apoia o trabalho em sala com energia e disposição, sempre presente para os alunos.",
+    "categoria": "auxiliar"
+  },
+
+  {
+    "id": 28,
+    "nome": "Amanda",
+    "cargo": "Apoio Escolar",
+    "disciplina": "",
+    "foto": "/equipe/amanda-apoio.jpg",
+    "bio": "Integra a equipe de apoio escolar, garantindo o bom andamento das atividades diárias.",
+    "categoria": "apoio"
+  },
+  {
+    "id": 29,
+    "nome": "Karol",
+    "cargo": "Apoio Escolar",
+    "disciplina": "",
+    "foto": "/equipe/karol.jpg",
+    "bio": "Atua no apoio escolar acompanhando alunos e equipe em todos os momentos.",
+    "categoria": "apoio"
+  },
+  {
+    "id": 30,
+    "nome": "Geovana",
+    "cargo": "Apoio Escolar",
+    "disciplina": "",
+    "foto": "/equipe/geovana.jpg",
+    "bio": "Sempre disposta a ajudar, contribui para uma rotina organizada e acolhedora.",
+    "categoria": "apoio"
+  },
+
+  {
+    "id": 31,
+    "nome": "Eduardo",
+    "cargo": "Bem-Estar",
+    "disciplina": "",
+    "foto": "/equipe/eduardo.jpg",
+    "bio": "Cuida do bem-estar de toda a comunidade escolar, mantendo o ambiente seguro e cuidado.",
+    "categoria": "bem-estar"
+  },
+  {
+    "id": 32,
+    "nome": "Vanessa",
+    "cargo": "Bem-Estar",
+    "disciplina": "",
+    "foto": "/equipe/vanessa.jpg",
+    "bio": "Integra a equipe de bem-estar, garantindo conforto e acolhimento no dia a dia escolar.",
+    "categoria": "bem-estar"
   }
 ]
