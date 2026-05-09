@@ -14,9 +14,21 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/colegio-evolucao](http://localhost:3000/colegio-evolucao) with your browser to see the result under the configured base path.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the page by modifying `src/app/page.tsx`. The page auto-updates as you edit the file.
+
+## Quality checks
+
+```bash
+npm test
+npx tsc --noEmit
+npm run build
+```
+
+## Favicon assets
+
+The browser and device icons live in `src/app/favicon.ico`, `src/app/icon.png`, and `src/app/apple-icon.png`. They are derived from the header/footer logo source at `public/logo-icone.png`; update them together and keep the `metadata.icons` URLs in `src/app/layout.tsx` prefixed with `/colegio-evolucao` for static export deployments.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 

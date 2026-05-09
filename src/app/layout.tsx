@@ -21,6 +21,15 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     type: "website",
   },
+  icons: {
+    icon: [
+      { url: "/colegio-evolucao/favicon.ico", sizes: "any" },
+      { url: "/colegio-evolucao/icon.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [
+      { url: "/colegio-evolucao/apple-icon.png", type: "image/png", sizes: "180x180" },
+    ],
+  },
 };
 
 export default function RootLayout({
